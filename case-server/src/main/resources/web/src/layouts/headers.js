@@ -39,9 +39,10 @@ class Headers extends React.Component {
     )
     return getCookies('username') ? (
       <Header style={{ zIndex: 9 }}>
-        <a href="/" style={{ color: '#fff', fontSize: 24 }}>
-          AgileTC
-        </a>
+        {/*<a href="/" style={{ color: '#fff', fontSize: 24 }}>*/}
+        {/*  AgileTC*/}
+        {/*  /!*banshan*!/*/}
+        {/*</a>*/}
         {getCookies('username') ? (
           <Dropdown overlay={menu} overlayClassName="dropStyle" placement="bottomLeft">
             <div className="user">

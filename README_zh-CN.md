@@ -38,8 +38,40 @@ git clone https://github.com/didi/AgileTC.git
 - 修改application-dev.properties中spring.datasource的配置。默认数据库端口号为3306
 
 ##### 运行
+关键的目录部分
+```
+.
+├── case-server                        # 后端服务代码目录
+│   ├── src                            # 主要源码目录
+│       ├── main                       # 应用主程序，包括java业务逻辑
+│           ├── java                   # Java源代码
+│               └── your.package.name  # 项目包名，存放所有Java类
+│       ├── resources                  # 配置资源文件夹，包括application.properties等
+│       └── ...
+├── web                                # 前端应用代码目录
+│   ├── src                             # 前端源代码
+│       ├── assets                      # 静态资源文件
+│       ├── components                  # 组件
+│       ├── pages                       # 页面
+│       ├── router                      # 路由配置
+│       ├── store                       # 状态管理
+│       └── ...
+├── README.md                          # 项目阅读文件
+├── CONTRIBUTING.md                    # 贡献指南
+├── Dockerfile                         # Docker部署配置文件
+└── ...
+```
+###### 前端
+- 安装nvm `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.5/install.sh | bash`
+- 建议安装node版本12 `nvm install 12`
+  - 前端无修改，无需改动
+  - 前端有修改
+    - 在web根目录下，执行`npm install`
+    - 在web根目录下，执行`npm run build`
+###### 后端
 - `mvn spring-boot:run` （在case-server目录下执行）
 - 浏览器打开 http://localhost:8094/case/caseList/1
+- 若前端有更新node_modules，可能需要更新maven
 
 #### 整体架构
 <img width="60%" height="60%" src="https://dpubstatic.udache.com/static/dpubimg/7ad7eef0-0bbb-49c5-80fe-52aa192b02a9.png"/>
