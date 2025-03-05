@@ -81,7 +81,7 @@ class LogIn extends React.PureComponent {
               {getFieldDecorator('username', {
                 rules: [{ required: true, message: '请填写账号' }],
                 initialValue: undefined,
-              })(<Input placeholder="账号" prefix={<Icon type="user" />} />)}
+              })(<Input placeholder="账号-请输入姓名全拼" prefix={<Icon type="user" />} />)}
             </Form.Item>
             {type === '1' && (
               <Form.Item label="">
