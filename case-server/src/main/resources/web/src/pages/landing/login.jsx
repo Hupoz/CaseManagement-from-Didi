@@ -30,7 +30,7 @@ class LogIn extends React.PureComponent {
           body: { ...value },
         }).then(res => {
           if (res && res.code === 200) {
-            message.success('登陆成功')
+            message.success('登录成功')
             window.location.href = utils.getQueryString('jumpto')
           } else {
             message.error(res.msg)
