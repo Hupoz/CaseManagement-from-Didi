@@ -53,7 +53,7 @@ class FileTree extends React.Component {
   componentWillReceiveProps(nextProps) {
     if (!_.isEqual(nextProps.treeData, this.props.treeData)) {
       this.setState({ treeData: nextProps.treeData }, () => {
-        this.initTreeExpandedKeys(true);
+        this.initTreeExpandedKeys(false);  // true，全量展开；false，不全量展开，以expandedKeys为准
       });
     }
   }
@@ -506,7 +506,7 @@ class FileTree extends React.Component {
               onExpand={this.onExpand}
               expandedKeys={expandedKeys}
               autoExpandParent={autoExpandParent}
-              defaultExpandAll
+              defaultExpandAll={false}  // 配置为不全量展开，优先级低于expandedKeys的配置
               onSelect={selectedKeys => {
                 if (selectedKeys.length > 0) {
                   let newSelect = selectedKeys[0];
