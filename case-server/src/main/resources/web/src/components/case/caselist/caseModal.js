@@ -158,8 +158,8 @@ class CaseModal extends React.Component {
         url = `${this.props.doneApiPrefix}/file/import`;
       } else if (/(?:xls|xlsx)$/i.test(caseFile.name)) {
         url = `${this.props.doneApiPrefix}/file/importExcel`;
-      } 
-    
+      }
+
       params = new FormData();
       params.append('file', caseFile);
       params.append('creator', getCookies('username'));
@@ -178,13 +178,73 @@ class CaseModal extends React.Component {
             ? '新建测试用例集成功'
             : '复制测试用例集成功',
         );
-        if (this.state.operate === 'add') {
-          let urls = `${this.props.baseUrl}/caseManager/${this.props.productId}/${res.data}/undefined/0`;
-          router.push(urls);
-        }
 
-        this.props.onClose(false);
-        this.props.onUpdate && this.props.onUpdate();
+        // 创建3个测试任务
+        const caseId = res.data;
+        const creator = getCookies('username');
+
+        // 测试任务参数
+        const tasks = [
+          {
+            title: `冒烟测试`,
+            owner: creator,
+            description: '仅包含P0级别的用例',
+            chooseContent: '{"priority":["1"],"resource":[]}',
+            caseId: caseId,
+            creator: creator,
+            expectStartTime: '',
+            expectEndTime: ''
+          },
+          {
+            title: `功能测试`,
+            owner: creator,
+            description: '包含全部用例',
+            chooseContent: '{"priority":["0"],"resource":[]}',
+            caseId: caseId,
+            creator: creator,
+            expectStartTime: '',
+            expectEndTime: ''
+          },
+          {
+            title: `回归测试`,
+            owner: creator,
+            description: '仅包含P0级别的用例',
+            chooseContent: '{"priority":["1"],"resource":[]}',
+            caseId: caseId,
+            creator: creator,
+            expectStartTime: '',
+            expectEndTime: ''
+          }
+        ];
+
+        // 按顺序创建测试任务（冒烟测试→功能测试→回归测试）
+        tasks.reduce((promise, task) => {
+          return promise.then(() => {
+            return request(`${this.props.doneApiPrefix}/record/create`, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify(task)
+            });
+          });
+        }, Promise.resolve())
+          .then(() => {
+            console.log('测试任务创建成功');
+          })
+          .catch(error => {
+            console.error('创建测试任务出错:', error);
+          })
+          .finally(() => {
+            // 无论任务创建结果如何，继续原有流程
+            if (this.state.operate === 'add') {
+              let urls = `${this.props.baseUrl}/caseManager/${this.props.productId}/${caseId}/undefined/0`;
+              router.push(urls);
+            }
+
+            this.props.onClose(false);
+            this.props.onUpdate && this.props.onUpdate();
+          });
       } else {
         message.error(res.msg);
       }
