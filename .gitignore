@@ -1,5 +1,5 @@
 # 忽略 Maven/Gradle 编译产物目录
-target/
+case-server/target/
 build/
 out/
 
