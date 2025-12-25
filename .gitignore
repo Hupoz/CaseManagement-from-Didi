@@ -1,0 +1,15 @@
+# 忽略 Maven/Gradle 编译产物目录
+target/
+build/
+out/
+
+# 忽略 jar 包（兜底，防止单独提交 jar 文件）
+*.jar
+*.jar.original
+
+# 忽略其他无用文件（可选，按需添加）
+*.log
+*.tmp
+*.cache
+.idea/
+*.iml
