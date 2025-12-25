@@ -1,0 +1,261 @@
+2025-02-20 16:55:38.159 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:50)]:Starting CaseServerApplication on zhuyihaodeMacBook-Pro.local with PID 72843 (/Users/zhuyihao/Desktop/projects/AgileTC/case-server/target/classes started by zhuyihao in /Users/zhuyihao/Desktop/projects/AgileTC/case-server)
+2025-02-20 16:55:38.159 [restartedMain][INFO ][org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:652)]:The following profiles are active: dev
+2025-02-20 16:55:38.197 [restartedMain][INFO ][org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:225)]:For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-02-20 16:55:39.108 [restartedMain][INFO ][org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization(PostProcessorRegistrationDelegate.java:330)]:Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$EnhancerBySpringCGLIB$$8797aac7] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-02-20 16:55:39.133 [restartedMain][INFO ][org.springframework.ws.soap.addressing.server.AbstractAddressingEndpointMapping.afterPropertiesSet(AbstractAddressingEndpointMapping.java:236)]:Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2025-02-20 16:55:39.216 [restartedMain][INFO ][com.alibaba.druid.spring.boot.autoconfigure.DruidDataSourceAutoConfigure.dataSource(DruidDataSourceAutoConfigure.java:56)]:Init DruidDataSource
+2025-02-20 16:55:40.039 [restartedMain][INFO ][com.alibaba.druid.pool.DruidDataSource.init(DruidDataSource.java:1002)]:{dataSource-1} inited
+2025-02-20 16:55:40.618 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:90)]:Tomcat initialized with port(s): 8443 (http) 8094 (http)
+2025-02-20 16:55:40.635 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8443"]
+2025-02-20 16:55:40.646 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8094"]
+2025-02-20 16:55:40.664 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting service [Tomcat]
+2025-02-20 16:55:40.665 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting Servlet engine: [Apache Tomcat/9.0.24]
+2025-02-20 16:55:40.768 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring embedded WebApplicationContext
+2025-02-20 16:55:40.768 [restartedMain][INFO ][org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:284)]:Root WebApplicationContext: initialization completed in 2571 ms
+2025-02-20 16:55:40.858 [restartedMain][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextInitialized(IocCloseListener.java:25)]:[监听器注册成功..]com.xiaoju.framework.listener.IocCloseListener
+2025-02-20 16:55:41.023 [restartedMain][INFO ][com.corundumstudio.socketio.SocketIOServer.startAsync(SocketIOServer.java:146)]:Session store / pubsub factory used: MemoryStoreFactory (local session store only)
+2025-02-20 16:55:41.214 [nioEventLoopGroup-2-1][INFO ][com.corundumstudio.socketio.SocketIOServer$1.operationComplete(SocketIOServer.java:171)]:SocketIO server started at port: 8095
+2025-02-20 16:55:41.214 [restartedMain][INFO ][com.xiaoju.framework.handler.SocketIOServiceImpl.start(SocketIOServiceImpl.java:214)]:socket server start.
+2025-02-20 16:55:41.383 [restartedMain][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.initialize(ExecutorConfigurationSupport.java:171)]:Initializing ExecutorService 'applicationTaskExecutor'
+2025-02-20 16:55:41.490 [restartedMain][INFO ][org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping.<init>(WelcomePageHandlerMapping.java:54)]:Adding welcome page: class path resource [web/dist/index.html]
+2025-02-20 16:55:41.570 [restartedMain][WARN ][org.thymeleaf.templatemode.TemplateMode.parse(TemplateMode.java:150)]:[THYMELEAF][restartedMain] Template Mode 'LEGACYHTML5' is deprecated. Using Template Mode 'HTML' instead.
+2025-02-20 16:55:46.695 [restartedMain][INFO ][org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer.startServer(OptionalLiveReloadServer.java:57)]:LiveReload server is running on port 35729
+2025-02-20 16:55:46.728 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8443"]
+2025-02-20 16:55:46.768 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8094"]
+2025-02-20 16:55:46.775 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.start(TomcatWebServer.java:202)]:Tomcat started on port(s): 8443 (http) 8094 (http) with context path ''
+2025-02-20 16:55:46.779 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarted(StartupInfoLogger.java:59)]:Started CaseServerApplication in 8.974 seconds (JVM running for 9.858)
+2025-02-20 16:55:46.835 [http-nio-8094-exec-1][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-02-20 16:55:46.835 [http-nio-8094-exec-1][INFO ][org.springframework.web.servlet.FrameworkServlet.initServletBean(FrameworkServlet.java:524)]:Initializing Servlet 'dispatcherServlet'
+2025-02-20 16:55:46.845 [http-nio-8094-exec-1][INFO ][org.springframework.web.servlet.FrameworkServlet.initServletBean(FrameworkServlet.java:546)]:Completed initialization in 10 ms
+2025-02-20 16:58:13.089 [Thread-10][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.shutdown(ExecutorConfigurationSupport.java:208)]:Shutting down ExecutorService 'applicationTaskExecutor'
+2025-02-20 16:58:17.421 [Thread-10][INFO ][com.corundumstudio.socketio.SocketIOServer.stop(SocketIOServer.java:221)]:SocketIO server stopped
+2025-02-20 16:58:17.421 [Thread-10][INFO ][com.alibaba.druid.pool.DruidDataSource.close(DruidDataSource.java:1885)]:{dataSource-1} closing ...
+2025-02-20 16:58:17.426 [Thread-10][INFO ][com.alibaba.druid.pool.DruidDataSource.close(DruidDataSource.java:1955)]:{dataSource-1} closed
+2025-02-20 16:58:17.445 [Thread-10][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextDestroyed(IocCloseListener.java:30)]:[监听到容器关闭..]com.xiaoju.framework.listener.IocCloseListener
+2025-02-20 17:02:16.594 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:50)]:Starting CaseServerApplication on zhuyihaodeMacBook-Pro.local with PID 77038 (/Users/zhuyihao/Desktop/projects/AgileTC/case-server/target/classes started by zhuyihao in /Users/zhuyihao/Desktop/projects/AgileTC/case-server)
+2025-02-20 17:02:16.595 [restartedMain][INFO ][org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:652)]:The following profiles are active: dev
+2025-02-20 17:02:16.648 [restartedMain][INFO ][org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:225)]:For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-02-20 17:02:17.837 [restartedMain][INFO ][org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization(PostProcessorRegistrationDelegate.java:330)]:Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$EnhancerBySpringCGLIB$$e667c26d] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-02-20 17:02:17.869 [restartedMain][INFO ][org.springframework.ws.soap.addressing.server.AbstractAddressingEndpointMapping.afterPropertiesSet(AbstractAddressingEndpointMapping.java:236)]:Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2025-02-20 17:02:17.965 [restartedMain][INFO ][com.alibaba.druid.spring.boot.autoconfigure.DruidDataSourceAutoConfigure.dataSource(DruidDataSourceAutoConfigure.java:56)]:Init DruidDataSource
+2025-02-20 17:02:18.889 [restartedMain][INFO ][com.alibaba.druid.pool.DruidDataSource.init(DruidDataSource.java:1002)]:{dataSource-1} inited
+2025-02-20 17:02:19.847 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:90)]:Tomcat initialized with port(s): 8443 (http) 8094 (http)
+2025-02-20 17:02:19.866 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8443"]
+2025-02-20 17:02:19.879 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8094"]
+2025-02-20 17:02:19.898 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting service [Tomcat]
+2025-02-20 17:02:19.898 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting Servlet engine: [Apache Tomcat/9.0.24]
+2025-02-20 17:02:20.038 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring embedded WebApplicationContext
+2025-02-20 17:02:20.039 [restartedMain][INFO ][org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:284)]:Root WebApplicationContext: initialization completed in 3390 ms
+2025-02-20 17:02:20.195 [restartedMain][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextInitialized(IocCloseListener.java:25)]:[监听器注册成功..]com.xiaoju.framework.listener.IocCloseListener
+2025-02-20 17:02:20.410 [restartedMain][INFO ][com.corundumstudio.socketio.SocketIOServer.startAsync(SocketIOServer.java:146)]:Session store / pubsub factory used: MemoryStoreFactory (local session store only)
+2025-02-20 17:02:20.614 [nioEventLoopGroup-2-1][INFO ][com.corundumstudio.socketio.SocketIOServer$1.operationComplete(SocketIOServer.java:171)]:SocketIO server started at port: 8095
+2025-02-20 17:02:20.614 [restartedMain][INFO ][com.xiaoju.framework.handler.SocketIOServiceImpl.start(SocketIOServiceImpl.java:214)]:socket server start.
+2025-02-20 17:02:20.803 [restartedMain][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.initialize(ExecutorConfigurationSupport.java:171)]:Initializing ExecutorService 'applicationTaskExecutor'
+2025-02-20 17:02:20.921 [restartedMain][INFO ][org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping.<init>(WelcomePageHandlerMapping.java:54)]:Adding welcome page: class path resource [web/dist/index.html]
+2025-02-20 17:02:20.986 [restartedMain][WARN ][org.thymeleaf.templatemode.TemplateMode.parse(TemplateMode.java:150)]:[THYMELEAF][restartedMain] Template Mode 'LEGACYHTML5' is deprecated. Using Template Mode 'HTML' instead.
+2025-02-20 17:02:25.223 [restartedMain][INFO ][org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer.startServer(OptionalLiveReloadServer.java:57)]:LiveReload server is running on port 35729
+2025-02-20 17:02:25.261 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8443"]
+2025-02-20 17:02:25.268 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8094"]
+2025-02-20 17:02:25.274 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.start(TomcatWebServer.java:202)]:Tomcat started on port(s): 8443 (http) 8094 (http) with context path ''
+2025-02-20 17:02:25.279 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarted(StartupInfoLogger.java:59)]:Started CaseServerApplication in 9.25 seconds (JVM running for 11.105)
+2025-02-20 17:02:25.340 [http-nio-8094-exec-2][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-02-20 17:02:25.340 [http-nio-8094-exec-2][INFO ][org.springframework.web.servlet.FrameworkServlet.initServletBean(FrameworkServlet.java:524)]:Initializing Servlet 'dispatcherServlet'
+2025-02-20 17:02:25.347 [http-nio-8094-exec-2][INFO ][org.springframework.web.servlet.FrameworkServlet.initServletBean(FrameworkServlet.java:546)]:Completed initialization in 7 ms
+2025-02-20 17:14:20.855 [Thread-10][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.shutdown(ExecutorConfigurationSupport.java:208)]:Shutting down ExecutorService 'applicationTaskExecutor'
+2025-02-20 19:26:41.186 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:50)]:Starting CaseServerApplication on zhuyihaodeMacBook-Pro.local with PID 87113 (/Users/zhuyihao/Desktop/projects/AgileTC/case-server/target/classes started by zhuyihao in /Users/zhuyihao/Desktop/projects/AgileTC/case-server)
+2025-02-20 19:26:41.188 [restartedMain][INFO ][org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:652)]:The following profiles are active: dev
+2025-02-20 19:26:41.318 [restartedMain][INFO ][org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:225)]:For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-02-20 19:26:42.430 [restartedMain][INFO ][org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization(PostProcessorRegistrationDelegate.java:330)]:Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$EnhancerBySpringCGLIB$$1382429] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-02-20 19:26:42.470 [restartedMain][INFO ][org.springframework.ws.soap.addressing.server.AbstractAddressingEndpointMapping.afterPropertiesSet(AbstractAddressingEndpointMapping.java:236)]:Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2025-02-20 19:26:42.558 [restartedMain][INFO ][com.alibaba.druid.spring.boot.autoconfigure.DruidDataSourceAutoConfigure.dataSource(DruidDataSourceAutoConfigure.java:56)]:Init DruidDataSource
+2025-02-20 19:26:43.501 [restartedMain][INFO ][com.alibaba.druid.pool.DruidDataSource.init(DruidDataSource.java:1002)]:{dataSource-1} inited
+2025-02-20 19:26:44.243 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:90)]:Tomcat initialized with port(s): 8443 (http) 8094 (http)
+2025-02-20 19:26:44.261 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:26:44.272 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:26:44.290 [restartedMain][ERROR][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:175)]:Failed to initialize component [Connector[HTTP/1.1-8094]]
+org.apache.catalina.LifecycleException: Protocol handler initialization failed
+	at org.apache.catalina.connector.Connector.initInternal(Connector.java:983) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.core.StandardService.initInternal(StandardService.java:533) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:1059) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:136) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:173) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.startup.Tomcat.start(Tomcat.java:459) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:105) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.<init>(TomcatWebServer.java:86) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getTomcatWebServer(TomcatServletWebServerFactory.java:416) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.embedded.tomcat.TomcatServletWebServerFactory.getWebServer(TomcatServletWebServerFactory.java:180) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.createWebServer(ServletWebServerApplicationContext.java:180) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.onRefresh(ServletWebServerApplicationContext.java:153) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:543) ~[spring-context-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:391) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1204) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at com.xiaoju.framework.CaseServerApplication.main(CaseServerApplication.java:16) ~[classes/:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_321]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_321]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_321]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_321]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:49) ~[spring-boot-devtools-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+Caused by: java.net.BindException: Address already in use
+	at sun.nio.ch.Net.bind0(Native Method) ~[?:1.8.0_321]
+	at sun.nio.ch.Net.bind(Net.java:438) ~[?:1.8.0_321]
+	at sun.nio.ch.Net.bind(Net.java:430) ~[?:1.8.0_321]
+	at sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:225) ~[?:1.8.0_321]
+	at sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:74) ~[?:1.8.0_321]
+	at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:230) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:213) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1124) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1137) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:574) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:74) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.connector.Connector.initInternal(Connector.java:980) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	... 26 more
+2025-02-20 19:26:44.291 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting service [Tomcat]
+2025-02-20 19:26:44.291 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting Servlet engine: [Apache Tomcat/9.0.24]
+2025-02-20 19:26:44.404 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring embedded WebApplicationContext
+2025-02-20 19:26:44.404 [restartedMain][INFO ][org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:284)]:Root WebApplicationContext: initialization completed in 3086 ms
+2025-02-20 19:26:44.502 [restartedMain][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextInitialized(IocCloseListener.java:25)]:[监听器注册成功..]com.xiaoju.framework.listener.IocCloseListener
+2025-02-20 19:26:44.675 [restartedMain][INFO ][com.corundumstudio.socketio.SocketIOServer.startAsync(SocketIOServer.java:146)]:Session store / pubsub factory used: MemoryStoreFactory (local session store only)
+2025-02-20 19:26:44.915 [nioEventLoopGroup-2-1][INFO ][com.corundumstudio.socketio.SocketIOServer$1.operationComplete(SocketIOServer.java:171)]:SocketIO server started at port: 8095
+2025-02-20 19:26:44.915 [restartedMain][INFO ][com.xiaoju.framework.handler.SocketIOServiceImpl.start(SocketIOServiceImpl.java:214)]:socket server start.
+2025-02-20 19:26:45.131 [restartedMain][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.initialize(ExecutorConfigurationSupport.java:171)]:Initializing ExecutorService 'applicationTaskExecutor'
+2025-02-20 19:26:45.256 [restartedMain][INFO ][org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping.<init>(WelcomePageHandlerMapping.java:54)]:Adding welcome page: class path resource [web/dist/index.html]
+2025-02-20 19:26:45.320 [restartedMain][WARN ][org.thymeleaf.templatemode.TemplateMode.parse(TemplateMode.java:150)]:[THYMELEAF][restartedMain] Template Mode 'LEGACYHTML5' is deprecated. Using Template Mode 'HTML' instead.
+2025-02-20 19:26:49.466 [restartedMain][WARN ][org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer.startServer(OptionalLiveReloadServer.java:60)]:Unable to start LiveReload server
+2025-02-20 19:26:49.493 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:26:49.494 [restartedMain][ERROR][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:175)]:Failed to start component [Connector[HTTP/1.1-8443]]
+org.apache.catalina.LifecycleException: Protocol handler start failed
+	at org.apache.catalina.connector.Connector.startInternal(Connector.java:1008) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:183) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.core.StandardService.addConnector(StandardService.java:227) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.addPreviouslyRemovedConnectors(TomcatWebServer.java:263) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.start(TomcatWebServer.java:195) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.startWebServer(ServletWebServerApplicationContext.java:297) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.finishRefresh(ServletWebServerApplicationContext.java:163) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:552) ~[spring-context-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:391) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1204) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at com.xiaoju.framework.CaseServerApplication.main(CaseServerApplication.java:16) ~[classes/:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_321]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_321]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_321]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_321]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:49) ~[spring-boot-devtools-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+Caused by: java.net.BindException: Address already in use
+	at sun.nio.ch.Net.bind0(Native Method) ~[?:1.8.0_321]
+	at sun.nio.ch.Net.bind(Net.java:438) ~[?:1.8.0_321]
+	at sun.nio.ch.Net.bind(Net.java:430) ~[?:1.8.0_321]
+	at sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:225) ~[?:1.8.0_321]
+	at sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:74) ~[?:1.8.0_321]
+	at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:230) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:213) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1124) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.AbstractEndpoint.start(AbstractEndpoint.java:1210) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.coyote.AbstractProtocol.start(AbstractProtocol.java:585) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.connector.Connector.startInternal(Connector.java:1005) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	... 19 more
+2025-02-20 19:26:49.494 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Stopping ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:26:49.494 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:26:49.495 [restartedMain][ERROR][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:175)]:Failed to start component [Connector[HTTP/1.1-8094]]
+org.apache.catalina.LifecycleException: Protocol handler start failed
+	at org.apache.catalina.connector.Connector.startInternal(Connector.java:1008) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:183) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.core.StandardService.addConnector(StandardService.java:227) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.addPreviouslyRemovedConnectors(TomcatWebServer.java:263) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.embedded.tomcat.TomcatWebServer.start(TomcatWebServer.java:195) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.startWebServer(ServletWebServerApplicationContext.java:297) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.finishRefresh(ServletWebServerApplicationContext.java:163) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:552) ~[spring-context-5.1.9.RELEASE.jar:5.1.9.RELEASE]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:141) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:391) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1215) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1204) ~[spring-boot-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+	at com.xiaoju.framework.CaseServerApplication.main(CaseServerApplication.java:16) ~[classes/:?]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:1.8.0_321]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[?:1.8.0_321]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:1.8.0_321]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[?:1.8.0_321]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:49) ~[spring-boot-devtools-2.1.8.RELEASE.jar:2.1.8.RELEASE]
+Caused by: java.net.BindException: Address already in use
+	at sun.nio.ch.Net.bind0(Native Method) ~[?:1.8.0_321]
+	at sun.nio.ch.Net.bind(Net.java:438) ~[?:1.8.0_321]
+	at sun.nio.ch.Net.bind(Net.java:430) ~[?:1.8.0_321]
+	at sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:225) ~[?:1.8.0_321]
+	at sun.nio.ch.ServerSocketAdaptor.bind(ServerSocketAdaptor.java:74) ~[?:1.8.0_321]
+	at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:230) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:213) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1124) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.tomcat.util.net.AbstractEndpoint.start(AbstractEndpoint.java:1210) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.coyote.AbstractProtocol.start(AbstractProtocol.java:585) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	at org.apache.catalina.connector.Connector.startInternal(Connector.java:1005) ~[tomcat-embed-core-9.0.24.jar:9.0.24]
+	... 19 more
+2025-02-20 19:26:49.499 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Pausing ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:26:49.499 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Pausing ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:26:49.499 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Stopping service [Tomcat]
+2025-02-20 19:26:49.500 [restartedMain][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextDestroyed(IocCloseListener.java:30)]:[监听到容器关闭..]com.xiaoju.framework.listener.IocCloseListener
+2025-02-20 19:26:49.505 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:The stop() method was called on component [StandardServer[-1]] after stop() had already been called. The second call will be ignored.
+2025-02-20 19:26:49.505 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Stopping ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:26:49.505 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Destroying ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:26:49.505 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Stopping ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:26:49.505 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Destroying ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:26:49.508 [restartedMain][INFO ][org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLoggingListener.logMessage(ConditionEvaluationReportLoggingListener.java:136)]:
+
+Error starting ApplicationContext. To display the conditions report re-run your application with 'debug' enabled.
+2025-02-20 19:26:49.510 [restartedMain][ERROR][org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter.report(LoggingFailureAnalysisReporter.java:40)]:
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+The Tomcat connector configured to listen on port 8443 failed to start. The port may already be in use or the connector may be misconfigured.
+
+Action:
+
+Verify the connector's configuration, identify and stop any process that's listening on port 8443, or configure this application to listen on another port.
+
+2025-02-20 19:26:49.512 [restartedMain][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.shutdown(ExecutorConfigurationSupport.java:208)]:Shutting down ExecutorService 'applicationTaskExecutor'
+2025-02-20 19:26:53.866 [restartedMain][INFO ][com.corundumstudio.socketio.SocketIOServer.stop(SocketIOServer.java:221)]:SocketIO server stopped
+2025-02-20 19:26:53.867 [restartedMain][INFO ][com.alibaba.druid.pool.DruidDataSource.close(DruidDataSource.java:1885)]:{dataSource-1} closing ...
+2025-02-20 19:26:53.872 [restartedMain][INFO ][com.alibaba.druid.pool.DruidDataSource.close(DruidDataSource.java:1955)]:{dataSource-1} closed
+2025-02-20 19:31:42.062 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarting(StartupInfoLogger.java:50)]:Starting CaseServerApplication on zhuyihaodeMacBook-Pro.local with PID 87328 (/Users/zhuyihao/Desktop/projects/AgileTC/case-server/target/classes started by zhuyihao in /Users/zhuyihao/Desktop/projects/AgileTC/case-server)
+2025-02-20 19:31:42.063 [restartedMain][INFO ][org.springframework.boot.SpringApplication.logStartupProfileInfo(SpringApplication.java:652)]:The following profiles are active: dev
+2025-02-20 19:31:42.095 [restartedMain][INFO ][org.springframework.boot.logging.DeferredLog.logTo(DeferredLog.java:225)]:For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-02-20 19:31:43.182 [restartedMain][INFO ][org.springframework.context.support.PostProcessorRegistrationDelegate$BeanPostProcessorChecker.postProcessAfterInitialization(PostProcessorRegistrationDelegate.java:330)]:Bean 'org.springframework.ws.config.annotation.DelegatingWsConfiguration' of type [org.springframework.ws.config.annotation.DelegatingWsConfiguration$$EnhancerBySpringCGLIB$$77aa5a9f] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2025-02-20 19:31:43.210 [restartedMain][INFO ][org.springframework.ws.soap.addressing.server.AbstractAddressingEndpointMapping.afterPropertiesSet(AbstractAddressingEndpointMapping.java:236)]:Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2025-02-20 19:31:43.291 [restartedMain][INFO ][com.alibaba.druid.spring.boot.autoconfigure.DruidDataSourceAutoConfigure.dataSource(DruidDataSourceAutoConfigure.java:56)]:Init DruidDataSource
+2025-02-20 19:31:44.077 [restartedMain][INFO ][com.alibaba.druid.pool.DruidDataSource.init(DruidDataSource.java:1002)]:{dataSource-1} inited
+2025-02-20 19:31:44.589 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.initialize(TomcatWebServer.java:90)]:Tomcat initialized with port(s): 8443 (http) 8094 (http)
+2025-02-20 19:31:44.604 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:31:44.613 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:31:44.630 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting service [Tomcat]
+2025-02-20 19:31:44.630 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting Servlet engine: [Apache Tomcat/9.0.24]
+2025-02-20 19:31:44.734 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring embedded WebApplicationContext
+2025-02-20 19:31:44.734 [restartedMain][INFO ][org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.prepareWebApplicationContext(ServletWebServerApplicationContext.java:284)]:Root WebApplicationContext: initialization completed in 2639 ms
+2025-02-20 19:31:44.821 [restartedMain][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextInitialized(IocCloseListener.java:25)]:[监听器注册成功..]com.xiaoju.framework.listener.IocCloseListener
+2025-02-20 19:31:44.967 [restartedMain][INFO ][com.corundumstudio.socketio.SocketIOServer.startAsync(SocketIOServer.java:146)]:Session store / pubsub factory used: MemoryStoreFactory (local session store only)
+2025-02-20 19:31:45.121 [nioEventLoopGroup-2-1][INFO ][com.corundumstudio.socketio.SocketIOServer$1.operationComplete(SocketIOServer.java:171)]:SocketIO server started at port: 8095
+2025-02-20 19:31:45.121 [restartedMain][INFO ][com.xiaoju.framework.handler.SocketIOServiceImpl.start(SocketIOServiceImpl.java:214)]:socket server start.
+2025-02-20 19:31:45.272 [restartedMain][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.initialize(ExecutorConfigurationSupport.java:171)]:Initializing ExecutorService 'applicationTaskExecutor'
+2025-02-20 19:31:45.365 [restartedMain][INFO ][org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping.<init>(WelcomePageHandlerMapping.java:54)]:Adding welcome page: class path resource [web/dist/index.html]
+2025-02-20 19:31:45.416 [restartedMain][WARN ][org.thymeleaf.templatemode.TemplateMode.parse(TemplateMode.java:150)]:[THYMELEAF][restartedMain] Template Mode 'LEGACYHTML5' is deprecated. Using Template Mode 'HTML' instead.
+2025-02-20 19:31:49.124 [restartedMain][INFO ][org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer.startServer(OptionalLiveReloadServer.java:57)]:LiveReload server is running on port 35729
+2025-02-20 19:31:49.153 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8443"]
+2025-02-20 19:31:49.161 [restartedMain][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Starting ProtocolHandler ["http-nio-8094"]
+2025-02-20 19:31:49.198 [restartedMain][INFO ][org.springframework.boot.web.embedded.tomcat.TomcatWebServer.start(TomcatWebServer.java:202)]:Tomcat started on port(s): 8443 (http) 8094 (http) with context path ''
+2025-02-20 19:31:49.201 [restartedMain][INFO ][org.springframework.boot.StartupInfoLogger.logStarted(StartupInfoLogger.java:59)]:Started CaseServerApplication in 7.502 seconds (JVM running for 8.296)
+2025-02-20 19:32:09.213 [http-nio-8094-exec-1][INFO ][org.apache.juli.logging.DirectJDKLog.log(DirectJDKLog.java:173)]:Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-02-20 19:32:09.214 [http-nio-8094-exec-1][INFO ][org.springframework.web.servlet.FrameworkServlet.initServletBean(FrameworkServlet.java:524)]:Initializing Servlet 'dispatcherServlet'
+2025-02-20 19:32:09.228 [http-nio-8094-exec-1][INFO ][org.springframework.web.servlet.FrameworkServlet.initServletBean(FrameworkServlet.java:546)]:Completed initialization in 14 ms

@@ -1,0 +1,5 @@
+2025-02-13 16:55:31.864 [Thread-10][INFO ][org.springframework.scheduling.concurrent.ExecutorConfigurationSupport.shutdown(ExecutorConfigurationSupport.java:208)]:Shutting down ExecutorService 'applicationTaskExecutor'
+2025-02-13 16:55:38.404 [Thread-10][INFO ][com.corundumstudio.socketio.SocketIOServer.stop(SocketIOServer.java:221)]:SocketIO server stopped
+2025-02-13 16:55:38.408 [Thread-10][INFO ][com.alibaba.druid.pool.DruidDataSource.close(DruidDataSource.java:1885)]:{dataSource-1} closing ...
+2025-02-13 16:55:38.420 [Thread-10][INFO ][com.alibaba.druid.pool.DruidDataSource.close(DruidDataSource.java:1955)]:{dataSource-1} closed
+2025-02-13 16:55:38.513 [Thread-10][INFO ][com.xiaoju.framework.listener.IocCloseListener.contextDestroyed(IocCloseListener.java:30)]:[监听到容器关闭..]com.xiaoju.framework.listener.IocCloseListener
